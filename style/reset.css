@@ -1,0 +1,19 @@
+*
+*::before
+*:: after{
+
+}
+
+
+body {
+    margin: 0;
+}
+
+img {
+    display: block;
+    width : 100%
+}
+
+.wrapper {
+    width : 1280px;
+}

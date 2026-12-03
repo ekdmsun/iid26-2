@@ -10,8 +10,23 @@
   font-weight: 700;
   transition: background-color 0.3s ease;
 
+
+/* 화면너비가 768 미만일떄 */
+  @media (max-width<768px) {
+    .status-banner-box {
+    background-color: red !important;
+    }
+  }
+
   .status-indicator {
     font-size: 0.95rem;
+
+    &::after {
+      @media (width < 48rem) {
+        content: "여기 추가된 텍스트입니다" ;
+
+      }
+    }
   }
 }
 
@@ -137,14 +152,7 @@
    📱 [미디어 쿼리 구간] 화면 너비가 768px 이하일 때 분기
    ======================================================= */
 @media (max-width: 768px) {
-  /* 상태 바 변경 */
-  .status-banner-box {
-    background-color: #e03131 !important;
 
-    .status-indicator::after {
-      content: " ➔ 📱 모바일 뷰 (768px 이하) 작동 중!";
-    }
-  }
 
   /* 2-1. GNB: PC 메뉴 숨기고 햄버거 노출 */
   .mq-gnb {
